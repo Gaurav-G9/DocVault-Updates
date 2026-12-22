@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "appId": "com.docvault.app.stable",
-  "versionName": "1.0.3-stable",
-  "versionCode": 9,
-  "file": "DocVault-1.0.3-stable-build-9-arm64.apk",
-  "size": 24433187,
-  "sha256": "2ed5e56ffacba262509aa00029034f53fad38fe0fa1d5757a26be03f9b83de90"
+  "versionName": "1.0.4-stable",
+  "versionCode": 10,
+  "file": "DocVault-1.0.4-stable-build-10-arm64.apk",
+  "size": 23219247,
+  "sha256": "1ffdf6227539496e8123084197df020f63393f30068e81ebe1a89432fe4868dc"
 }
